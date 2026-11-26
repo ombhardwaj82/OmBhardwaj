@@ -1,0 +1,230 @@
+html{
+    text-align: center;
+    scroll-behavior: smooth;
+    background-color: #000000;
+}
+
+nav1{
+    background-color: #313132;
+    color: rgb(255, 255, 255);
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 40px;
+}
+nav1 a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 20px;
+    font:100% 'Segoe UI', sans-serif;
+    background: rgba(255, 255, 255, 0); /* Fully transparent */
+    backdrop-filter: blur(3px); /* No blur initially */
+    
+
+}
+#button1 {
+    background-color: #226fff;
+    color: rgb(255, 255, 255);
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 40px;
+}
+#button2 {
+    background-color: #2d3035;
+    color: rgb(255, 255, 255);
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 40px;
+}
+#button3 {
+    background-color: #226fff;
+    color: rgb(255, 255, 255);
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 40px;
+}
+#button4 {
+    background-color: #2d3035;
+    color: rgb(255, 255, 255);
+   
+    text-align: center;
+    text-decoration: none;
+    
+    font-size: 16px;
+    
+    cursor: pointer;
+    border-radius: 40px;
+}
+.bg1{
+    background-image: url('1.png');
+    min-height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    
+}
+.bg2{
+    background-image: url('1.png');
+    min-height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    
+}
+.bg3{
+    margin-top: 10px;
+    background-image: url('1.png');
+    min-height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    
+}
+.bg4{
+    background-image: url('1.png');
+    min-height: 55vh;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    justify-content: center;
+    
+}
+main{
+    color: #ffffff;
+}
+#Hello {
+    color: #ffffff;
+    font-size: 63px;
+    font-weight: bold;
+    font-family: 'Segoe UI', sans-serif;
+}
+.caption {
+    color: #b7b7b7;
+    
+    font-size: 20px;
+}
+#hero{
+    background: radial-gradient(circle, rgb(146, 57, 234), rgb(77, 116, 208));
+                -webkit-background-clip: text;
+                background-clip: text;
+                color: transparent;
+}
+.container {
+    display: flex;
+    width: 100%;
+    height: 500px;
+}
+
+.left {
+    width: 40%;
+    height: 100%;
+    padding: 30px;
+}
+
+.left img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.right {
+    width: 50%;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.blueSmall {
+    color: #30a1f8;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-family: 'Segoe UI', sans-serif;
+}
+.partH1 {
+    color: #ffffff;
+    font-size: 63px;
+    font-weight: bold;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.aboutContainer {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+.aboutPart {
+    background-image: url('bnp2.jpg');
+    padding: 150px;
+    margin-bottom: 20px;
+    border-radius: 25px;
+    width: 300px;
+}
+.work-card {
+    background-color: #1a1a1a;
+    padding: 40px;
+    margin-bottom: 20px;
+    margin-left: 15%;
+    border-radius: 25px;
+    width: 60%;
+}
+.work-card:hover {
+    background-color: #1a1a1a;
+    transform: translateY(-12px);
+    border-color: #031f36;
+}
+.card-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+.heading1 {
+    color: #ffffff;
+    font-size: 50px;
+    font-weight: bold;
+    font-family: 'Segoe UI', sans-serif;
+}
+.heading2 {
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: bold;
+    font-family: 'Segoe UI', sans-serif;
+}
+.gray {
+    color: #b7b7b7;
+    font-size: 15px;
+    font-family: 'Segoe UI', sans-serif;
+}
+footer {
+    color: rgb(255, 255, 255);
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    
+}
